@@ -16,6 +16,8 @@
 
 ### 4. Initial setup
 
+----
+
 ## Japanese
 本ページでは、odenwlan-node の Windows環境におけるインストール方法をご案内します。
 
@@ -24,7 +26,7 @@
 * インストール先フォルダはなるべく短いパスにしてください。例えば、Cドライブなどの直下にフォルダ (例: C:¥odenwlan¥ )を作成し、そこにインストールされることをおすすめいたします。
 * フォルダパスにはマルチバイト文字列(例: 日本語文字)を含まないでください。
 
-## 1. 最新版バイナリのダウンロード
+### 1. 最新版バイナリのダウンロード
 まず、[Latest releases](https://github.com/odentools/odenwlan-node/releases/latest)ページを開いてください。
 
 次に、適切なアーカイブファイル (例: odenwlan-win32-ia32-vX.Y.Z.zip) をご選択ください。
