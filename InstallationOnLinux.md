@@ -1,6 +1,6 @@
 # Installation on Linux
 
-Just simply :)
+Just simply!!!
 
 1. Download an archive file (odenwlan-linux-x64-vX.Y.Z.zip) of latest binary from [Latest Releases](https://github.com/odentools/odenwlan-node/releases/tag/v1.3.0).
 2. Extract it to your home directory.
@@ -9,7 +9,7 @@ Just simply :)
 All was completed! Have a nice day!
 
 If you face to something problems? Please post to Issues page or make a pull requests.
-Your commit is so highly appreciated :)
+Your commit is so highly appreciated :+1: 
 
 ----
 
