@@ -12,9 +12,9 @@
 
 ### 2. Extract the archive
 
-### 2. Register to startup
+### 3. Register to startup
 
-### 3. Initial setup
+### 4. Initial setup
 
 ## Japanese
 本ページでは、odenwlan-node の Windows環境におけるインストール方法をご案内します。
