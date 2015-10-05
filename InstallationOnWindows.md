@@ -2,12 +2,14 @@
 
 ## Japanese
 
-## 1. Get a latest binary
-Firstly, please open the [Releases page](https://github.com/odentools/odenwlan-node/releases/latest).
+## 1. 最新版バイナリのダウンロード
+まず、[Releases page](https://github.com/odentools/odenwlan-node/releases/latest) を開いて、
+適切なアーカイブファイル (例: odenwlan-win32-ia32-vX.Y.Z.zip) をご選択ください。
+ファイルを選択すると、ダウンロードが開始されます。
 
-Then, choose a suitable binary file (e.g. odenwlan-win32-ia32-vX.Y.Z.zip). When you clicked it, your browser will start the downloading the file.
+## 2. アーカイブの展開
 
-## 2. Extract
+Cドライブの直下にフォルダ(例: C:¥odenwlan¥)を作成し、ダウンロードされたZIPファイルをそのフォルダへ展開してください。
 
 ## English
 Under construction...
