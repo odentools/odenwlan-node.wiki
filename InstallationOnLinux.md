@@ -8,8 +8,9 @@ Just simply!!!
 
 All was completed! Have a nice day!
 
-**If you face to something problems?**
+## If you face to something problems?
 Please post to Issues page or make a pull requests.
+
 Your commit is so highly appreciated :+1:
 And...If you are student of our university :school:, we will treat you a pizza :pizza:. cheers!
 
