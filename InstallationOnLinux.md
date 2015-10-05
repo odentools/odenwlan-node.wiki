@@ -6,6 +6,11 @@ Just simply :)
 2. Extract it to your home directory.
 3. Launch the executable file (odenwlan) which included to extracted directory.
 
+All was completed! Have a nice day!
+
+If you face to something problems? Please post to Issues page or make a pull requests.
+Your commit is so highly appreciated :)
+
 ----
 
 [Back to wiki home](Home)
