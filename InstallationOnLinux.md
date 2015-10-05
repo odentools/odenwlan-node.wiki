@@ -12,7 +12,7 @@ All was completed! Have a nice day!
 Please post to Issues page or make a pull requests.
 
 Your commit is so highly appreciated :+1:
-And...If you are student of our university :school:, we will treat you a pizza :pizza:. cheers!
+And...If you are student of our university :school:, maybe we will treat you a pizza :pizza:. cheers!
 
 ----
 
