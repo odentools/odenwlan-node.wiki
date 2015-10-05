@@ -2,11 +2,19 @@
 
 ## English
 
-## 0. CAUTION
+### 0. CAUTION
 
 * Works on Windows 7 and later version.
 * We recommends to deploy an unzipped file to the root folder, and that folder path should as short as possible. e.g. C:\odenwlan\
 * DON'T to include the multi-byte string (e.g. Japanese character) in the folder path.
+
+### 1. Get a latest binary
+
+### 2. Extract the archive
+
+### 2. Register to startup
+
+### 3. Initial setup
 
 ## Japanese
 本ページでは、odenwlan-node の Windows環境におけるインストール方法をご案内します。
